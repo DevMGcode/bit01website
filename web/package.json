@@ -1,0 +1,9 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Landing y sitio público de PaseaPerros (HTML/CSS/JS estático)",
+  "scripts": {
+    "dev": "npx --yes serve ."
+  }
+}

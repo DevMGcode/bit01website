@@ -1,25 +1,42 @@
-## bit01website
-## Bienvenidos a tu nueva app para pasear perritos
+# PaseaPerros
 
-# Pasear Perritos App 🐾
+Marketplace de paseadores de perros con geolocalización en vivo, sistema de reservas, chat en tiempo real entre dueño y paseador, y rating de servicios.
 
-Bienvenido a **Pasear Perritos App**, una aplicación web dedicada a conectar dueños de mascotas con paseadores de perros locales. Esta aplicación está diseñada para facilitar la búsqueda y reserva de paseadores de perros de confianza en tu área.
+## Estructura del monorepo
 
-## Tecnologías Utilizadas
+```
+.
+├── web/      Landing y sitio público (HTML/CSS/JS estático)
+├── api/      Backend Express + TypeScript + MongoDB
+└── mobile/   App React Native con Expo (iOS + Android)
+```
 
-- **HTML**: Para la estructura y contenido de las páginas web.
-- **CSS**: Para el diseño y estilo, incluyendo un diseño totalmente responsivo para una experiencia óptima en todos los dispositivos.
-- **JavaScript**: Para la interactividad y validación de formularios en tiempo real.
-  
-## Características Principales
+## Stack
 
-- **Búsqueda de Paseadores de Perros**: Encuentra paseadores disponibles en tu zona frente a catalogo disponible.
-- **Reservas en Tiempo**: Realiza reservas de paseos para tu mascota.
-- **Validación de Formularios**: Los formularios están validados en tiempo real para proporcionar una experiencia sin errores.
+- **Web:** HTML, CSS, JavaScript vanilla
+- **API:** Node.js 20, Express, TypeScript, MongoDB (Mongoose), Zod, JWT, Socket.io, Pino, Vitest
+- **Mobile:** Expo SDK 52, TypeScript, Expo Router, Zustand, TanStack Query, react-native-maps, expo-location, socket.io-client, expo-notifications
 
-## Estado del Proyecto
+## Funcionalidades planificadas
 
-Este proyecto se encuentra en una fase activa de desarrollo y actualización constante.
+1. App React Native (iOS + Android)
+2. Mapa con geolocalización en vivo (Google Maps SDK)
+3. Chat en tiempo real con Socket.io
+4. Backend Express + MongoDB
+5. Sistema de reservas con calendario
+6. Notificaciones push (Firebase Cloud Messaging)
+7. Rating y reviews de paseadores
 
+## Desarrollo
 
-**Autor:** MeliiG
+Cada workspace tiene su propio README con instrucciones específicas.
+
+```bash
+npm run dev:web      # sirve la landing
+npm run dev:api      # corre el backend en modo dev
+npm run dev:mobile   # arranca Expo
+```
+
+## Estado
+
+En desarrollo activo. Roadmap por fases en este README y en las ramas `feat/*` del repositorio.

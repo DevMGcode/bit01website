@@ -1,0 +1,19 @@
+{
+  "name": "paseaperros",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PaseaPerros monorepo: landing web, API backend y app móvil",
+  "workspaces": [
+    "web",
+    "api",
+    "mobile"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=web",
+    "dev:api": "npm run dev --workspace=api",
+    "dev:mobile": "npm run start --workspace=mobile"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
